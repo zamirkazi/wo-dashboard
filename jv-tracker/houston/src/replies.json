@@ -6397,5 +6397,24 @@
    "lastOut": "2026-11-23",
    "ask": "Closed on mandate, no detail given and none worth chasing. Not an opt-out. Three names on the thread - jayde@, victoria@, jess@treearcgroup.com - all come off any property send list."
   }
+ },
+ {
+  "firm": "Powers Capital",
+  "person": "Ryan McShea",
+  "title": "Principal, Equity Advisory",
+  "email": "ryan@powerscapital.us",
+  "channel": "direct",
+  "stage": "conditional",
+  "ts": "2026-11-30T20:52:28Z",
+  "quote": "If the basis for comparable is correct this sounds like a JV deal Zamir",
+  "action": "A warm relationship re-opened off LinkedIn, not off the campaign. Zamir wrote to McShea at 12:21 ET on 30 Nov saying he had seen a post about an investor McShea knows looking for a multifamily deal, and asked Kevin to send the info; Kevin sent the model and deal presentation at 12:43; McShea answered at 14:52, two hours later. The reply is a conditional endorsement from an equity advisory, not an LP cheque - Powers Capital places equity, so the investor behind the LinkedIn post is still unnamed and unsized. What makes the row worth working is the condition he chose: the comparable basis. That is the single most verifiable claim in the whole deck and the one ZMR can substantiate same-day with the CoStar comp set, so the gate is ours to clear rather than his to wait out. FLAG - Kevin's 30 Nov send carries an EIGHTH number set, not the 11.10.26 package: 20.0% deal-level IRR / 2.18x, 6.9% Year 1 CoC building to 8.7% in Year 2, 6.75% Year 1 cap off a ~6% tax-adjusted in-place, 6.00% exit, 7.00% untrended YoC, $23.8M agency at 5.63% with a 2% buydown and 2 years I/O, $11.93M LP equity, closing mid-January 2027. The marketed 11.10.26 file says 21.1% / 2.28x on a 5.51% coupon with $12.03M of LP equity. McShea is reading the lower, later set - check which one is now the house number before anyone quotes the older figures back at him, and note that deal.json does not yet carry this set.",
+  "tags": [],
+  "heat": 3,
+  "followup": {
+   "owed": "us",
+   "lastOut": "2026-11-30",
+   "ask": "Answer the condition he named: send the comparable-basis support, the CoStar comp set behind the $245-274K/unit comparable-vintage Houston pricing and the $150-172K/unit 2015-17 product 5.7 miles away, so he can verify the half-of-comps claim himself. The Houston Comp file Zamir sent Advertise.com on 10 Nov is the same evidence. In the same note ask the two things the row cannot move without: who the investor is and what size cheque, and whether they take LP JV positions or only direct. Also settle internally which number set is the house number before replying - Kevin sent him 20.0% / 2.18x / $11.93M on 30 Nov, not the 11.10.26 marketed 21.1% / 2.28x / $12.03M."
+  },
+  "has": "package"
  }
 ]
