@@ -1353,13 +1353,16 @@
    "note": "Family-office blast (fo_SEND.csv), not the equity list. Mike Kane's own office, Devon PA."
   },
   {
-   "channel": "peblast",
+   "channel": "windmass",
    "firm": "Farallon Capital Management",
-   "person": "Nick Carbone",
-   "email": "NCarbone@faralloncapital.com",
-   "sent": "2026-10-29",
+   "person": "Jawad Ahmed",
+   "email": "jahmed@faralloncapital.com",
+   "sent": "2026-11-10",
    "outcome": "replied",
-   "note": "From the v5 PE send (GMass campaign 54069404). Signature gives ncarbone@farcap.com as an alternate; the send went to the faralloncapital.com address and reached him."
+   "note": "TWO contacts at one firm. Nick Carbone was mailed on the 29 Oct v5 PE send (GMass 54069404) and has never replied. The live relationship is Jawad Ahmed, Managing Director, introduced by Mitchell Voss of WindMass 10 Nov 19:56; he took a call 20 Nov and received the full diligence pack 23 Nov. Keep Carbone on the record so the blast is not re-sent to the firm.",
+   "also": [
+    "NCarbone@faralloncapital.com"
+   ]
   },
   {
    "channel": "peblast",
