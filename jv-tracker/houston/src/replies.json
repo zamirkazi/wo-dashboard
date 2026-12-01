@@ -1585,20 +1585,22 @@
  },
  {
   "firm": "Mattoni Group",
-  "person": "Vicente P. Cotrim Jr.",
-  "title": "Director of Finance",
-  "email": "vcotrim@mattonigroup.com",
-  "stage": "materials",
-  "ts": "2026-10-30T14:07:14Z",
-  "quote": "Can you send us the full package?",
-  "tags": [],
-  "heat": 4,
-  "action": "A finance director asking for the package inside an hour of the send, with Rodrigo Caporal on the thread. Coral Gables, so a short flight from Tampa if it goes anywhere. No objection of any kind, Houston included. Same instruction as Kensington Stern: send it today, and send the same package to both so the answers line up if they compare notes.",
+  "person": "Ricardo Caporal",
+  "title": "President",
+  "email": "rcaporal@mattonigroup.com",
+  "stage": "pass",
+  "ts": "2026-12-01T00:26:54Z",
+  "quote": "We are focused on florida deals - mainly south florida, tampa and Orlando",
+  "tags": [
+   "strategy-mismatch"
+  ],
+  "heat": 1,
+  "action": "A finance director asking for the package inside an hour of the send, with Rodrigo Caporal on the thread. Coral Gables, so a short flight from Tampa if it goes anywhere. No objection of any kind, Houston included. Same instruction as Kensington Stern: send it today, and send the same package to both so the answers line up if they compare notes. CLOSED 1 Dec 00:26. The answer came from Ricardo Caporal, the PRESIDENT, not from Cotrim who asked for the package - a principal closing it out rather than a finance director letting it drift, which is why thirty-one days of silence ended in one line. The pass is pure geography and it is a mandate boundary, not a view: south Florida, Tampa and Orlando. Nothing about Houston, the basis, the vintage or the returns, and nothing that a price cut or a better file would move. Note the shape of it for the next deal: Mattoni sits in Coral Gables and buys in Tampa, which is where ZMR is headquartered. Cotrim asked for the full package inside an hour of the first send and Kevin sent it the same morning, so the interest was real - it was the market that was wrong, not the sponsor. This is a genuine keep-warm name for a Florida deal, and the only firm on the board to say so in those words.",
   "channel": "peblast",
   "followup": {
-   "owed": "them",
-   "lastOut": "2026-10-30",
-   "ask": "Package sent 30 Oct."
+   "owed": "none",
+   "lastOut": "2026-11-30",
+   "ask": "Closed on geography. Nothing owed. Put Mattoni on the Florida list - Caporal named south Florida, Tampa and Orlando unprompted, and Cotrim asked for the full package inside an hour on this one, so the appetite is real where the market fits."
   },
   "has": "package"
  },
