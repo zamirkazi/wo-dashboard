@@ -2051,21 +2051,14 @@
   "title": null,
   "email": "abonilla@garnier.cr",
   "channel": "direct",
-  "stage": "question",
-  "ts": "2026-11-10T23:32:30Z",
-  "quote": "Thanks Zamir, will talk ea closer look but interesting in understanding your exit timing (is this a long term hold or quick turnaround)? Also, minimum check size looking to fund the LP portion? | 10 Nov 23:32: \"Been bogged down closing a couple of other deals. Sorry I haven't gotten to it. Will keep you posted. Might have to pass if timing is critical, but will let you know by next week.\"",
-  "action": "Same-day reply off a cold YPO send, and he has the OM and the full model in hand - Zamir attached ZMR_SmartLivingAllenGenoa_OM.pdf and Houston_TX_SmartLivingAllenGenoa_ZMR_PF_10.26.26.xlsx. Two answers owed, neither of which is in any marketing document. The exit question is answerable from the model's own hold - the agency loan is five-year fixed and the exit runs at a 6.00% cap - but confirm the exact term with Kevin rather than inferring it from the 2.33x. The minimum check is the harder one: there is no stated minimum anywhere, the send that went out had the partial-check language cut from it, and he asked for it unprompted. This is the second time the question has come from the YPO side, where the money is individual tickets rather than fund allocations, so a number needs setting rather than improvising per reply.  A SOFT WARNING ATTACHED TO A SOFT YES. Bonilla is still in, still apologetic, and has not opened the file - he is closing other deals. 'Might have to pass if timing is critical' is him asking, without asking, how much runway he has. ANSWER THAT QUESTION PLAINLY, BECAUSE THE DATES ARE TIGHTER THAN 'NEXT WEEK'. Due diligence expires 20 November and the executed PSA puts closing at 21 December, a month earlier than the January date every marketing document quotes. If he comes back on 17 or 18 November that is already inside DD expiry. Telling him the real timetable now either moves him or frees the attention - both beat waiting a week for a maybe. HE IS READING A FILE THAT IS TWO GENERATIONS OLD. Bonilla holds the 10.26.26 model and the 21.5% / 2.33x / $11.77M / 5.71% set from 31 October. The live package is the 11.10.26 OM and model at 21.1% / 2.28x / 16.2% LP net / $12.03M / 5.51%. Sending the refresh is both the honest move and a natural reason to re-engage without chasing. ONE COMMITMENT ON THIS THREAD IS NOT RECORDED ANYWHERE ELSE: on 31 October Zamir told him the minimum check is '$1m min with discretion to flex down if needed for people I know', against a five-year hold. That is the only place a minimum has been quoted to anyone, and it sets a precedent for every individual investor who asks next - alongside the Strawman LP Terms that went to Advertise.com today. Note also that Microsoft flagged Zamir's address twice on this thread - 'You don't often get email from zamir@zmrcapital.com' - on a warm YPO introduction. A deliverability signal worth watching.",
+  "stage": "pass",
+  "ts": "2026-12-01T18:26:05Z",
+  "quote": "31 Oct 08:10, Bonilla: \"Thanks Zamir, will talk ea closer look but interesting in understanding your exit timing (is this a long term hold or quick turnaround)? Also, minimum check size looking to fund the LP portion?\" | 31 Oct 11:54 Zamir: \"5 year projected hold period. $1m min with discretion to flex down if needed for people I know.\" | 10 Nov 15:32, Bonilla: \"Been bogged down closing a couple of other deals. Sorry I haven't gotten to it. Will keep you posted. Might have to pass if timing is critical, but will let you know by next week.\" | 30 Nov 14:49 Zamir chase. | 1 Dec 18:26, Bonilla: \"Gonna pass on this one. Have too much tied up in a new transaction we are in construction on south of Denver. Thanks again for the info and all the best. Let's keep in touch to discuss future opportunities.\"",
+  "action": "PASSED 1 DEC 18:26, THREE WEEKS AFTER PROMISING AN ANSWER 'BY NEXT WEEK'. The reason is capital, not Houston and not the deal: Garnier has money tied up in a ground-up transaction south of Denver. Bonilla never raised a single objection to the basis, the submarket, the returns or the structure - he asked two clean questions on 31 October (hold period, minimum cheque), got clean answers the same morning, and then ran out of room. THE YPO CHANNEL'S FIRST FULL CYCLE ENDS HERE. This came in off the YPO subject line and it is the pattern that channel produces: fast engagement, real questions, then a timing wall - a peer with his own deals running rather than an allocator with a mandate. Worth remembering before more YPO sends are counted as pipeline. HE HOLDS THE 21.5% / 2.33x / 5.71% SET from 31 October and the 10.26.26 model - two revisions stale. He also closed with 'let's keep in touch to discuss future opportunities', which is an invitation rather than a formality from someone who answered every mail he got. Keep him, send the next one, and do not re-pitch this asset at a lower price: his constraint is his own balance sheet, not the number.",
   "tags": [
-   "hold-period",
-   "minimum-check"
+   "capital-paused"
   ],
-  "heat": 4,
-  "followup": {
-   "owed": "us",
-   "lastOut": "2026-11-30",
-   "ask": "Zamir chased 30 Nov 20:48 - 'any feedback for me' - which is a chase, not the answer. Bonilla said on 10 Nov he would revert within the week and warned he may pass if timing is critical, and he is STILL reading the 10.26 model. Neither thing he needs has gone: the real dates (DD 11 Dec, closing 11 Jan on the amended terms) and the current package. Twenty days on a superseded file against a man who flagged timing as his gating issue."
-  },
-  "has": "unclear"
+  "heat": 1
  },
  {
   "firm": "Basis Investment Group",
@@ -6435,6 +6428,25 @@
    "owed": "none",
    "lastOut": "2026-11-13",
    "ask": "Closed on timing, nothing owed. Put AIJ on a H2 2027 revisit list - Moreno named the date himself and the pass carries no view on Houston or on the deal. Alexander Odonga (alex@aij.global) is the second name on the thread."
+  }
+ },
+ {
+  "firm": "Pacific Reach",
+  "person": "Azim Jamal",
+  "title": "Principal",
+  "email": "ajamal@pacificreach.com",
+  "channel": "direct",
+  "stage": "meeting",
+  "ts": "2026-12-01T18:14:18Z",
+  "quote": "Thanks for sharing. Cc'ing my COO Corey on this message. Let's get on a call and you can walk us through.",
+  "tags": [],
+  "heat": 4,
+  "has": "package",
+  "action": "TWELVE MINUTES. Zamir sent the package at 18:02 and Jamal came back at 18:14 asking for a call and pulling in his COO, Corey Colville. That is the fastest conversion on the board by an order of magnitude, and it is a relationship send - the mail opens 'Hey brother' - not a list send. WHAT HE WAS SHOWN, which matters for the call: the 11.20.26 v2.0 OM and model on the 20.0% deal-level IRR / 2.18x set, 6.9% Year 1 cash-on-cash building to 8.7% in Year 2, cap building from ~6% in-place tax-adjusted to 6.75% in Year 1, 6.00% exit, 7.00% untrended YoC, 5.63% coupon, $11.93M LP equity. This is NOT the 11.10.26 file most of the board holds. THE COVER NOTE SAID TWO THINGS NOBODY ELSE HAS BEEN TOLD. First, 'it's a bit too small for our institutional capital partners' - an honest framing that happens to be the board's own finding after 280 passes. Second, 'we are going to go for a pricing adjustment too.' That is the first time the price-reduction decision appears in writing anywhere, and Alanna Wojciechowski at CastleSquare has been holding a feeler call on exactly that answer since 28 October. If the adjustment is real she should hear it from Zamir before it reaches her second-hand. BRING THE COO INTO THE INVITE. Colville is on the thread from message one, which usually means the diligence runs through him. Offer times today rather than asking when suits - this is the only inbound on the board that moved in minutes, and speed is the whole advantage.",
+  "followup": {
+   "owed": "us",
+   "lastOut": "2026-12-01",
+   "ask": "BOOK THE CALL. Jamal asked for one at 18:14 on 1 Dec and copied his COO Corey Colville (ccolville@pacificreach.com). Send concrete times, both men on the invite. Carry into it: he holds the 11.20.26 v2.0 package on the 20.0% / 2.18x / 5.63% / $11.93M set, so quote that set and not the 11.10.26 numbers. Be ready for the two questions every reader of this deal has asked - the affordability/household-income reconciliation (per-person $53K across 392 residents vs household ~$86.6K with ~40% two-earner) and the tax-adjusted exit cap that Machine Investment Group raised on 17 Nov. And settle, before the call, what 'pricing adjustment' means in a number, because it is in the mail he just read."
   }
  }
 ]

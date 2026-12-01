@@ -4641,9 +4641,11 @@
    "firm": "Pacific Reach",
    "person": "Azim Jamal",
    "email": "ajamal@pacificreach.com",
-   "also": [],
+   "also": [
+    "ccolville@pacificreach.com"
+   ],
    "sent": "2026-12-01",
-   "outcome": "sent"
+   "outcome": "replied"
   }
  ],
  "carveouts": [
