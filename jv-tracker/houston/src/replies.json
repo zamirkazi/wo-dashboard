@@ -2069,24 +2069,25 @@
  },
  {
   "firm": "Basis Investment Group",
-  "person": "Kunle Shoyombo",
-  "title": "Chief Investment Officer",
+  "person": "Kunle Shoyombo / Cyrus Johnson",
+  "title": "Chief Investment Officer / Senior Analyst, Acquisitions and Asset Management (BIG Equity Investors)",
   "email": "kshoyombo@basisinvgroup.com",
   "channel": "peblast",
-  "stage": "materials",
-  "ts": "2026-10-31T15:48:23Z",
-  "quote": "Happy to take a look, although we are very selective in Texas currently.",
-  "action": "Send the full package. He is the CIO and he is asking, which makes this the strongest thing the PE cohort has produced - that channel's other 25 replies are mostly size and market passes. Note what actually drew it: he is on the v5 list, but the reply quotes Zamir's hand-written 30 Oct 09:08 note ('Hey Kunle... happy to send full package'), not the 29 Oct merge, so the personal follow-up is what worked. The Texas line is a caveat, not a pass - he is open and screening hard, which is the softer version of the market objection the rest of the board keeps returning. Lead the package with the basis and the signed-lease trade-out record rather than the IRR. He saw the 21.1% / 2.30x / 9.0% set on the 5.94% coupon, so keep him on those figures. One housekeeping item on this firm: Tobi Abereoje left Basis as of 26 Aug and is still carried on the screened roster as not-mailed.  UPDATE 4 Nov 23:45: Zamir replied - 'sorry for the delay here, looping in the team. @Kevin Mawby can you please send' - with Kevin, Chip and Mike Regan copied. So the handoff happened but the send has not been confirmed in the record. This row is now waiting on ZMR's own team rather than on Basis, which is a different and more fixable problem than it looked.",
+  "stage": "pass",
+  "ts": "2026-12-01T13:30:31Z",
+  "quote": "based on the current realized negative rent growth and near 15% headline vacancy that this pocket of Houston is currently experiencing, we would probably need to temper underwriting assumptions a bit... After our preliminary adjustments, returns thin a bit to a point that, while appropriate for the newer vintage and proposed business plan, are too thin for our current value-add targets",
+  "action": "Send the full package. He is the CIO and he is asking, which makes this the strongest thing the PE cohort has produced - that channel's other 25 replies are mostly size and market passes. Note what actually drew it: he is on the v5 list, but the reply quotes Zamir's hand-written 30 Oct 09:08 note ('Hey Kunle... happy to send full package'), not the 29 Oct merge, so the personal follow-up is what worked. The Texas line is a caveat, not a pass - he is open and screening hard, which is the softer version of the market objection the rest of the board keeps returning. Lead the package with the basis and the signed-lease trade-out record rather than the IRR. He saw the 21.1% / 2.30x / 9.0% set on the 5.94% coupon, so keep him on those figures. One housekeeping item on this firm: Tobi Abereoje left Basis as of 26 Aug and is still carried on the screened roster as not-mailed.  UPDATE 4 Nov 23:45: Zamir replied - 'sorry for the delay here, looping in the team. @Kevin Mawby can you please send' - with Kevin, Chip and Mike Regan copied. So the handoff happened but the send has not been confirmed in the record. This row is now waiting on ZMR's own team rather than on Basis, which is a different and more fixable problem than it looked. CLOSED 1 Dec - AND THE PASS IS TWO WEEKS OLD. Kunle Shoyombo answered Zamir's 30 Nov 17:01 chase this morning with one line, 'My colleagues sent you an email on 11/17/26 (see the attached)', and forwarded the .eml. Basis declined on 17 NOVEMBER and ZMR never received it: the board carried them as a quiet package-holder through two more chases while the answer sat undelivered. Worth finding out why it never arrived - it is the second deliverability signal on this campaign after the Vlasic gateway block, and the one that cost the most. THE PASS CAME FROM BIG EQUITY INVESTORS, NOT BASIS. Cyrus Johnson, Senior Analyst at BIG Equity Investors LLC, wrote it 'on behalf of the Equity team here at Basis' from the same address - 180 Maiden Lane, Suite 3202. BIG is already on this board as a PASS relayed through Jeremy Slocumb at IPA ('BIG unlikely to get there due to location concerns'), so the two channels reached the same desk and got the same answer. That resolves the Slocumb duplicate-risk question for this name and corroborates his report: the location objection was real and it was BIG's. WHAT THEY ACTUALLY SAID IS THE SHARPEST MARKET-DATA OBJECTION ON THE BOARD. Not sentiment, not exposure - numbers: current realized NEGATIVE rent growth and near 15% HEADLINE VACANCY in this pocket of Houston. Against that they would temper near-term rent growth and pull back stabilized vacancy as a conservatism measure, and the returns then thin below their value-add targets. They were explicit that this is not one-off: 'based on feedback we've gotten on similar opportunities in and around Houston'. This collides head-on with the marketed story - low-to-mid 90s occupancy peaking at 95-96%, concessions burning off, +1.7% new-lease trade-outs - and it corroborates Machine Investment Group's demand-side finding that Houston occupancy is soft DESPITE lighter supply. Two independent readers now say the submarket data does not support the pitch. They closed warmly: 'We're looking forward to keeping engaged on the next one!' - a relationship kept, and the clearest-written reason yet for why Houston keeps failing at the underwriting stage rather than the screening stage.",
   "tags": [
-   "texas-selective"
+   "texas-selective",
+   "submarket-vacancy"
   ],
-  "heat": 3,
+  "heat": 1,
   "followup": {
-   "owed": "them",
-   "lastOut": "2026-11-17",
-   "ask": "Kevin sent the full package 5 Nov 14:10 - model, deck, T12, rent roll. Twelve days silent through two chases (12 and 17 Nov). Quiet package-holder, not a missing send."
+   "owed": "none",
+   "lastOut": "2026-11-30",
+   "ask": "Closed. Nothing owed to Basis or BIG. TWO THINGS FOR ZMR: find out why Cyrus Johnson's 17 Nov message never arrived - that is a deliverability failure that cost two weeks and two wasted chases - and take the vacancy figure seriously. Near 15% headline vacancy and negative realized rent growth in this pocket is a checkable claim; pull the submarket data and decide whether the occupancy story in the deck survives it before the next wave goes out."
   },
-  "has": "pending"
+  "has": "package"
  },
  {
   "firm": "Turtle Creek Wealth Advisors",

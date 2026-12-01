@@ -1679,7 +1679,10 @@
    "email": "kshoyombo@basisinvgroup.com",
    "sent": "2026-10-29",
    "outcome": "replied",
-   "note": "On the v5 PE send (row 42). Zamir followed up by hand on 30 Oct 09:08 with a personal note, and that is the message the reply quotes. Kept on peblast rather than direct so the hand-sent channel's 78-firm base stays honest."
+   "note": "On the v5 PE send (row 42). Zamir followed up by hand on 30 Oct 09:08 with a personal note, and that is the message the reply quotes. Kept on peblast rather than direct so the hand-sent channel's 78-firm base stays honest. PASSED 17 Nov via Cyrus Johnson at BIG Equity Investors (cjohnson@bigeqt.com), Basis's equity arm at the same address - but that message never reached ZMR and Shoyombo had to re-send it on 1 Dec. BIG Equity Investors also sits on this board separately through Slocumb's channel, same answer.",
+   "also": [
+    "cjohnson@bigeqt.com"
+   ]
   },
   {
    "channel": "direct",
