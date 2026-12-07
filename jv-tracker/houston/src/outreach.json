@@ -4646,6 +4646,20 @@
    ],
    "sent": "2026-12-01",
    "outcome": "replied"
+  },
+  {
+   "channel": "direct",
+   "firm": "Temerity Strategic Partners",
+   "person": "Mitch Fenbert",
+   "email": "mfenbert@temeritystrategic.com",
+   "also": [
+    "jlivingstone@temeritystrategic.com",
+    "bcohen@temeritystrategic.com",
+    "egomez@temeritystrategic.com",
+    "coser@temeritystrategic.com"
+   ],
+   "sent": "2026-11-19",
+   "outcome": "replied"
   }
  ],
  "carveouts": [
