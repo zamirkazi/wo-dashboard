@@ -6482,5 +6482,24 @@
   ],
   "title": "Vice President",
   "ts": "2026-12-07T17:35:00Z"
+ },
+ {
+  "action": "A NEW COUNTERPARTY ARRIVED TODAY THROUGH YPO, AND IT CAME IN THROUGH ZAMIR'S PEER NETWORK RATHER THAN THE CAMPAIGN. Logan Waller runs Waller Group Capital out of Dallas (214.704.5001, wallergroupcapital.com). Zamir asked Kevin at 14:27 CT on 9 Dec to \"send Logan the info on Smart Allen\"; Kevin sent the model and the deal presentation an hour later at 15:36 CT, and Logan came back at 16:23 CT with \"Received thanks\". That is a receipt, not a read - there is no question, no objection and no call request yet - so the only thing this row asserts today is that a warm YPO prospect now holds the full file and the next move is his.\n\nWHY IT IS ON THE BOARD AT ALL: the subject is \"Houston deal YPO\". It carries none of the eleven campaign subject lines, so Sweep A found it only because the body names Allen Genoa. This is the same structural blindness that hid Temerity for five weeks and hid RM Adviser's pass for a week - warm intros do not use the campaign subjects, and the board sees them only by accident.\n\nTHE NUMBER SET HE HOLDS. Kevin's send carries 20.0% deal-level IRR / 2.18x, 6.9% Year 1 cash-on-cash building to 8.7% in Year 2, ~6% in-place tax-adjusted cap building to 6.75% in Year 1, 6.00% exit, 7.00% untrended yield on cost, $23.8M agency at 5.63% all-in including a 2% buydown with two years I/O, and $11.93M of LP equity at 90/10. That is the set Kevin first used with Ryan McShea on 30 Nov, and deal.json STILL does not carry it - it is now the fifth set in circulation and the second firm to receive it. The same send also says \"closing mid-January 2027\", the marketing date, while the contract says 21 Dec; anyone reading the two side by side will ask which is real.\n\nWHAT TO DO: give it until roughly 12 Dec, then come back to Logan with a specific hook rather than a chase - either the 25 Nov underwriting walkthrough offered live, or Kevin's household-income correction ($53K per person across 392 residents, ~$71K median / ~$78K average household, ~40% of units with two earners), which is the single best answer ZMR has to the affordability objection and still sits in one Farallon thread. Note that his check size, mandate and whether Waller Group writes LP equity at all are all unknown - the firm is not on the equity roster and has never been screened.",
+  "channel": "direct",
+  "email": "logan@loganwaller.com",
+  "firm": "Waller Group Capital",
+  "followup": {
+   "owed": "them",
+   "lastOut": "2026-12-09",
+   "ask": "Logan has the model and the deal presentation as of 9 Dec 15:36 CT and acknowledged receipt. Awaiting his read. If nothing by ~12 Dec, come back with a hook, not a chase - offer the underwriting walkthrough, and lead with the household-income correction. Check size and mandate unknown; firm has never been screened against the equity roster."
+  },
+  "has": "package",
+  "heat": 2,
+  "person": "Logan Waller",
+  "quote": "9 Dec 14:27 CT — Zamir to Kevin, copying Logan: \"Hey Kevin, could you please send Logan the info on Smart Allen?\" | 9 Dec 15:36 CT — Kevin, with the model and deal presentation attached: \"We've been awarded Smart Living Allen Genoa, a 252-unit, 2023-build garden community in Southeast Houston... Returns: 20.0% deal-level IRR / 2.18x; 6.9% Year 1 cash-on-cash, building to 8.7% in Year 2... $11.93M of LP equity requested (90/10)... Timing: PSA executed and earnest money posted; closing mid-January 2027.\" | 9 Dec 16:23 CT — Logan Waller: \"Received thanks\"",
+  "stage": "materials",
+  "tags": [],
+  "title": null,
+  "ts": "2026-12-09T22:23:41Z"
  }
 ]

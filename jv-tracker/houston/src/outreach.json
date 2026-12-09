@@ -4660,6 +4660,14 @@
    ],
    "sent": "2026-11-19",
    "outcome": "replied"
+  },
+  {
+   "channel": "direct",
+   "firm": "Waller Group Capital",
+   "person": "Logan Waller",
+   "email": "logan@loganwaller.com",
+   "sent": "2026-12-09",
+   "outcome": "replied"
   }
  ],
  "carveouts": [
