@@ -4668,6 +4668,14 @@
    "email": "logan@loganwaller.com",
    "sent": "2026-12-09",
    "outcome": "replied"
+  },
+  {
+   "channel": "direct",
+   "firm": "Cahero Heritage",
+   "person": "Alfonso Cahero",
+   "email": "alfonso@cahero.com",
+   "sent": "2026-11-04",
+   "outcome": "replied"
   }
  ],
  "carveouts": [
